@@ -1,16 +1,6 @@
 # Источники графики
 
-Файлы баннера и схем `ai-pipeline.svg`, `rgb-led-diagram.svg`, `matrix-multiplier-diagram.svg` созданы специально для этого README. Они иллюстрируют сведения, уже указанные в соответствующих репозиториях, и не являются скриншотами результатов работы.
-
-## Изображения проектов
-
-| Файл | Источник |
-| --- | --- |
-| `riscv-soc.png` | [riscv-mini-soc-fpga/materials/RISC-V.png](https://github.com/djadik0/riscv-mini-soc-fpga/blob/main/materials/RISC-V.png) |
-| `uart-axi-waveform.png` | [uart_axi_lite/materials/waveform_AXI4_lite.png](https://github.com/djadik0/uart_axi_lite/blob/main/materials/waveform_AXI4_lite.png) |
-| `fpga-labs-waveform.png` | [FPGA_labs/06_AXI-Stream/materials/waveform_task_1.png](https://github.com/djadik0/FPGA_labs/blob/main/06_AXI-Stream/materials/waveform_task_1.png) |
-| `rtl-practice-waveform.png` | [rtl-fpga-practice/axi_stream_width_converter_32_to_8/materials/waveform_axi_stream_width_converter_32_to_8.png](https://github.com/djadik0/rtl-fpga-practice/blob/main/axi_stream_width_converter_32_to_8/materials/waveform_axi_stream_width_converter_32_to_8.png) |
-| `hacklab-diagram.png` | [hacklab26/doc/image/audio_nexys_a7.drawio.png](https://github.com/Konaree/hacklab26/blob/main/doc/image/audio_nexys_a7.drawio.png) - схема демонстрационной основы проекта |
+Файлы баннера созданы специально для этого README.
 
 ## Логотипы
 

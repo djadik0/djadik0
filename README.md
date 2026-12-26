@@ -55,7 +55,9 @@
 
 ### Языки и скрипты
 
-SystemVerilog, Verilog, Tcl; Python для проверки и связи с FPGA-платой; SystemRDL для описания регистровых карт.
+- **HDL:** SystemVerilog, Verilog.
+- **Скрипты:** Tcl, Python для проверки и связи с FPGA-платой.
+- **Описание регистровых карт:** SystemRDL.
 
 ### RTL, FPGA и архитектура СнК
 
@@ -66,7 +68,9 @@ SystemVerilog, Verilog, Tcl; Python для проверки и связи с FPG
 
 ### Интерфейсы и протоколы
 
-UART RX/TX, SPI Master, APB, AXI4-Lite, AXI-Stream, valid-ready handshake, valid-credit flow control, AMBA concepts.
+- **Последовательные интерфейсы:** UART RX/TX, SPI Master.
+- **Системные шины и потоковые интерфейсы:** APB, AXI4-Lite, AXI-Stream, AMBA concepts.
+- **Управление потоком:** valid-ready handshake, valid-credit flow control.
 
 ### Верификация, синтез и анализ
 
@@ -97,12 +101,13 @@ UART RX/TX, SPI Master, APB, AXI4-Lite, AXI-Stream, valid-ready handshake, valid
 Портфолио включает небольшие учебные RTL-модули и интеграционные проекты: RISC-V mini SoC, UART-to-AXI4-Lite bridge, аппаратный AI UART classifier, лабораторные работы по FPGA и мини-проекты по интерфейсам и цифровой логике.
 
 
-<table>
-<tr>
-<td width="160"><a href="https://github.com/djadik0/riscv-mini-soc-fpga"><img src="assets/riscv-soc.png" width="150" alt="Структурная схема RISC-V SoC из репозитория"></a></td>
-<td><strong><a href="https://github.com/djadik0/riscv-mini-soc-fpga">1. RISC-V Processor System on FPGA</a></strong><br><sub>SystemVerilog, C/C++, Vivado</sub><br><br>Учебная 32-битная RISC-V SoC-система на SystemVerilog.</td>
-</tr>
-</table>
+### 1. RISC-V Processor System on FPGA
+
+**Стек:** SystemVerilog, C/C++, Vivado
+
+**Ссылка:** https://github.com/djadik0/riscv-mini-soc-fpga
+
+Учебная 32-битная RISC-V SoC-система на SystemVerilog.
 
 <details>
 <summary>Что реализовано</summary>
@@ -118,12 +123,13 @@ UART RX/TX, SPI Master, APB, AXI4-Lite, AXI-Stream, valid-ready handshake, valid
 </details>
 
 
-<table>
-<tr>
-<td width="160"><a href="https://github.com/djadik0/uart_axi_lite"><img src="assets/uart-axi-waveform.png" width="150" alt="Осциллограмма AXI4-Lite из репозитория"></a></td>
-<td><strong><a href="https://github.com/djadik0/uart_axi_lite">2. UART to AXI4-Lite Bridge</a></strong><br><sub>SystemVerilog, Python, Vivado, XDC</sub><br><br>Учебный RTL-проект, в котором ПК через UART управляет AXI4-Lite регистровым блоком на FPGA.</td>
-</tr>
-</table>
+### 2. UART to AXI4-Lite Bridge
+
+**Стек:** SystemVerilog, Python, Vivado, XDC
+
+**Ссылка:** https://github.com/djadik0/uart_axi_lite
+
+Учебный RTL-проект, в котором ПК через UART управляет AXI4-Lite регистровым блоком на FPGA.
 
 <details>
 <summary>Что реализовано</summary>
@@ -140,12 +146,13 @@ UART RX/TX, SPI Master, APB, AXI4-Lite, AXI-Stream, valid-ready handshake, valid
 </details>
 
 
-<table>
-<tr>
-<td width="160"><a href="https://github.com/djadik0/fpga-ai-uart-classifier"><img src="assets/ai-pipeline.svg" width="150" alt="Схема конвейера классификатора изображений"></a></td>
-<td><strong><a href="https://github.com/djadik0/fpga-ai-uart-classifier">3. FPGA AI UART Classifier</a></strong><br><sub>SystemVerilog, Python, Vivado</sub><br><br>Учебный аппаратный классификатор изображений на FPGA с загрузкой данных по UART и RTL inference pipeline.</td>
-</tr>
-</table>
+### 3. FPGA AI UART Classifier
+
+**Стек:** SystemVerilog, Python, Vivado
+
+**Ссылка:** https://github.com/djadik0/fpga-ai-uart-classifier
+
+Учебный аппаратный классификатор изображений на FPGA с загрузкой данных по UART и RTL inference pipeline.
 
 <details>
 <summary>Что реализовано</summary>
@@ -161,12 +168,13 @@ UART RX/TX, SPI Master, APB, AXI4-Lite, AXI-Stream, valid-ready handshake, valid
 </details>
 
 
-<table>
-<tr>
-<td width="160"><a href="https://github.com/djadik0/FPGA_labs"><img src="assets/fpga-labs-waveform.png" width="150" alt="Осциллограмма AXI-Stream из лабораторных работ"></a></td>
-<td><strong><a href="https://github.com/djadik0/FPGA_labs">4. FPGA / RTL Labs</a></strong><br><sub>SystemVerilog, Tcl, Vivado</sub><br><br>Репозиторий с лабораторными работами по FPGA, RTL-проектированию и автоматизации Vivado.</td>
-</tr>
-</table>
+### 4. FPGA / RTL Labs
+
+**Стек:** SystemVerilog, Tcl, Vivado
+
+**Ссылка:** https://github.com/djadik0/FPGA_labs
+
+Репозиторий с лабораторными работами по FPGA, RTL-проектированию и автоматизации Vivado.
 
 <details>
 <summary>Основные темы</summary>
@@ -183,12 +191,13 @@ UART RX/TX, SPI Master, APB, AXI4-Lite, AXI-Stream, valid-ready handshake, valid
 </details>
 
 
-<table>
-<tr>
-<td width="160"><a href="https://github.com/djadik0/rtl-fpga-practice"><img src="assets/rtl-practice-waveform.png" width="150" alt="Осциллограмма преобразователя AXI-Stream"></a></td>
-<td><strong><a href="https://github.com/djadik0/rtl-fpga-practice">5. RTL / FPGA Practice</a></strong><br><sub>SystemVerilog, Vivado, SDC</sub><br><br>Репозиторий с небольшими RTL-задачами и мини-проектами.</td>
-</tr>
-</table>
+### 5. RTL / FPGA Practice
+
+**Стек:** SystemVerilog, Vivado, SDC
+
+**Ссылка:** https://github.com/djadik0/rtl-fpga-practice
+
+Репозиторий с небольшими RTL-задачами и мини-проектами.
 
 <details>
 <summary>Внутри есть</summary>
@@ -207,12 +216,13 @@ UART RX/TX, SPI Master, APB, AXI4-Lite, AXI-Stream, valid-ready handshake, valid
 </details>
 
 
-<table>
-<tr>
-<td width="160"><a href="https://github.com/djadik0/RGB-LED"><img src="assets/rgb-led-diagram.svg" width="150" alt="Схема RGB LED и семисегментного индикатора"></a></td>
-<td><strong><a href="https://github.com/djadik0/RGB-LED">6. RGB LED and 7-Segment Display Controller for Nexys A7-100T</a></strong><br><sub>SystemVerilog, XDC</sub><br><br>Учебный FPGA-проект для платы Nexys A7-100T.</td>
-</tr>
-</table>
+### 6. RGB LED and 7-Segment Display Controller for Nexys A7-100T
+
+**Стек:** SystemVerilog, XDC
+
+**Ссылка:** https://github.com/djadik0/RGB-LED
+
+Учебный FPGA-проект для платы Nexys A7-100T.
 
 <details>
 <summary>Что реализовано</summary>
@@ -229,12 +239,13 @@ UART RX/TX, SPI Master, APB, AXI4-Lite, AXI-Stream, valid-ready handshake, valid
 </details>
 
 
-<table>
-<tr>
-<td width="160"><a href="https://github.com/djadik0/Matrix-Multiplier"><img src="assets/matrix-multiplier-diagram.svg" width="150" alt="Схема умножителя матриц с FSM и MAC"></a></td>
-<td><strong><a href="https://github.com/djadik0/Matrix-Multiplier">7. Matrix Multiplier on SystemVerilog</a></strong><br><sub>SystemVerilog</sub><br><br>Параметризуемый модуль умножения квадратных матриц на SystemVerilog.</td>
-</tr>
-</table>
+### 7. Matrix Multiplier on SystemVerilog
+
+**Стек:** SystemVerilog
+
+**Ссылка:** https://github.com/djadik0/Matrix-Multiplier
+
+Параметризуемый модуль умножения квадратных матриц на SystemVerilog.
 
 <details>
 <summary>Что реализовано</summary>
@@ -250,12 +261,13 @@ UART RX/TX, SPI Master, APB, AXI4-Lite, AXI-Stream, valid-ready handshake, valid
 </details>
 
 
-<table>
-<tr>
-<td width="160"><a href="https://github.com/Konaree/hacklab26"><img src="assets/hacklab-diagram.png" width="150" alt="Структурная схема аудиотракта из репозитория Hack Lab"></a></td>
-<td><strong><a href="https://github.com/Konaree/hacklab26">8. Hack Lab 2026 - командный проект</a></strong><br><sub>SystemVerilog, Vivado</sub><br><br>Командный проект музыкального плеера для платы Nexys A7.</td>
-</tr>
-</table>
+### 8. Hack Lab 2026 - командный проект
+
+**Стек:** SystemVerilog, Vivado
+
+**Ссылка:** https://github.com/Konaree/hacklab26
+
+Командный проект музыкального плеера для платы Nexys A7.
 
 <details>
 <summary>Что реализовано в репозитории</summary>

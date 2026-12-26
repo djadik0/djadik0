@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-labelledby="t d">
-  <title id="t">RTL-конвейер классификатора изображений</title><desc id="d">UART, буфер изображения, свёртка, pooling, fully connected, argmax</desc>
-  <rect width="640" height="220" rx="16" fill="#142033"/><rect x="1" y="1" width="638" height="218" rx="15" fill="none" stroke="#35516d"/>
-  <text x="25" y="40" fill="#a9c7e0" font-family="Arial,sans-serif" font-size="17">FPGA · IMAGE CLASSIFIER</text>
-  <g fill="#223954" stroke="#69a7d6" stroke-width="2"><rect x="22" y="77" width="80" height="72" rx="7"/><rect x="124" y="77" width="80" height="72" rx="7"/><rect x="226" y="77" width="80" height="72" rx="7"/><rect x="328" y="77" width="80" height="72" rx="7"/><rect x="430" y="77" width="80" height="72" rx="7"/><rect x="532" y="77" width="80" height="72" rx="7"/></g>
-  <g fill="#eef5fb" font-family="Arial,sans-serif" font-size="15" text-anchor="middle"><text x="62" y="119">UART</text><text x="164" y="113">IMAGE</text><text x="164" y="132">BUFFER</text><text x="266" y="119">CONV</text><text x="368" y="119">POOL</text><text x="470" y="119">FC</text><text x="572" y="119">ARGMAX</text></g>
-  <g stroke="#8ebfe4" stroke-width="3" fill="none"><path d="M103 113h18m84 0h18m84 0h18m84 0h18m84 0h18"/></g>
-  <text x="25" y="192" fill="#91a8bc" font-family="Arial,sans-serif" font-size="14">SystemVerilog · Python · Vivado</text>
-</svg>
