@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-labelledby="t d">
+  <title id="t">Модуль умножения матриц</title><desc id="d">Параметризуемые матрицы, FSM и multiply-accumulate</desc>
+  <rect width="640" height="220" rx="16" fill="#142033"/><rect x="1" y="1" width="638" height="218" rx="15" fill="none" stroke="#35516d"/>
+  <text x="25" y="40" fill="#a9c7e0" font-family="Arial,sans-serif" font-size="17">MATRIX MULTIPLIER · SYSTEMVERILOG</text>
+  <g fill="#223954" stroke="#69a7d6" stroke-width="2"><rect x="28" y="74" width="110" height="100" rx="7"/><rect x="183" y="74" width="110" height="100" rx="7"/><rect x="338" y="74" width="110" height="100" rx="7"/><rect x="493" y="74" width="110" height="100" rx="7"/></g>
+  <g fill="#eef5fb" font-family="Arial,sans-serif" font-size="18" text-anchor="middle"><text x="83" y="121">A [N×N]</text><text x="238" y="121">B [N×N]</text><text x="393" y="112">FSM</text><text x="393" y="137">MAC</text><text x="548" y="121">C [N×N]</text></g>
+  <g stroke="#8ebfe4" stroke-width="3" fill="none"><path d="M139 123h40m115 0h40m115 0h40"/></g>
+</svg>

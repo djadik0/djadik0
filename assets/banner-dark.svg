@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+  <title id="title">Андрей Михайловский — RTL / ASIC / SoC Engineer</title>
+  <desc id="desc">Графитовый баннер с синими дорожками цифровой схемы и символом микросхемы</desc>
+  <rect width="1000" height="240" rx="18" fill="#101827"/>
+  <rect x="1" y="1" width="998" height="238" rx="17" fill="none" stroke="#34465f"/>
+  <g fill="none" stroke="#37658f" stroke-width="2" opacity=".8">
+    <path d="M620 28h80l30 30h80m-165 5h55l32 32h110m-182 36h48l28 28h112m-228 30h70l27 27h130"/>
+    <path d="M866 22v31l-35 35v40m104-95v37l-39 39v50M775 207v-27l25-25h48"/>
+    <path d="M590 201h74l30-30h42m-95-127v36l-31 31h-30"/>
+  </g>
+  <g fill="#6e9fc9"><circle cx="811" cy="58" r="4"/><circle cx="843" cy="95" r="4"/><circle cx="868" cy="211" r="4"/><circle cx="580" cy="111" r="4"/></g>
+  <rect x="785" y="75" width="115" height="115" rx="10" fill="#182b42" stroke="#76a9d2" stroke-width="2"/>
+  <rect x="807" y="97" width="71" height="71" rx="5" fill="#132239" stroke="#76a9d2"/>
+  <g stroke="#76a9d2" stroke-width="3"><path d="M813 68v-14m20 14v-14m20 14v-14m20 14v-14m-60 143v14m20-14v14m20-14v14m20-14v14M778 104h-14m14 21h-14m14 21h-14m14 21h-14m143-63h14m-14 21h14m-14 21h14m-14 21h14"/></g>
+  <text x="88" y="92" fill="#f2f6fb" font-family="Arial, sans-serif" font-size="38" font-weight="700">Андрей Михайловский</text>
+  <text x="90" y="136" fill="#8fc2eb" font-family="Arial, sans-serif" font-size="23" font-weight="600">RTL / ASIC / SoC Engineer</text>
+  <text x="90" y="176" fill="#b7c5d5" font-family="Arial, sans-serif" font-size="16">Digital Design  ·  SoC Integration  ·  RTL Optimization</text>
+</svg>
