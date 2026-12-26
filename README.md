@@ -53,7 +53,7 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-synopsys-white.png"><img src="assets/logo-synopsys.svg" height="28" alt="Synopsys"></picture>
 </p>
 
-### Языки и автоматизация
+### Языки и скрипты
 
 SystemVerilog, Verilog, Tcl; Python для проверки и связи с FPGA-платой; SystemRDL для описания регистровых карт.
 
